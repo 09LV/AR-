@@ -44,5 +44,11 @@ public class GamePlay : MonoBehaviour
     {
         yield return new WaitForSeconds(0.5f);
     }
+    public void OnMalayalamButtonClick()
+    {
+        card1.SetActive(false);
+        card2.SetActive(true);
+    }
+
 
 }
