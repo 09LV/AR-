@@ -43,7 +43,6 @@ public class VoiceTextDisplay : MonoBehaviour
         Debug.Log("VOICE TEST: Microphone listening started.");
         resultText.text = "Listening. Say Monday...";
     }
-
     private void OnListeningStopped()
     {
         Debug.Log("VOICE TEST: Listening stopped.");
@@ -80,5 +79,5 @@ public class VoiceTextDisplay : MonoBehaviour
 
         voiceExperience.VoiceEvents.OnFullTranscription.RemoveListener(
             OnFullText);
-    }
+    }   
 }

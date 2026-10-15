@@ -80,8 +80,6 @@ public class GamePlay : MonoBehaviour
         card2.SetActive(false);
         card3.SetActive(true);
     }
-
-    
 }
 
 

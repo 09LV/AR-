@@ -14,7 +14,6 @@ public class MicroPhone : MonoBehaviour
     {
         CheckMicrophonePermission();
     }
-
     void OnApplicationFocus(bool hasFocus)
     {
         if (hasFocus && !microphoneStarted)
@@ -22,7 +21,6 @@ public class MicroPhone : MonoBehaviour
             CheckMicrophonePermission();
         }
     }
-
     void CheckMicrophonePermission()
     {
         if (!Permission.HasUserAuthorizedPermission(
@@ -37,7 +35,6 @@ public class MicroPhone : MonoBehaviour
 
         StartMicrophone();
     }
-
     void StartMicrophone()
     {
         if (microphoneStarted)
@@ -51,10 +48,8 @@ public class MicroPhone : MonoBehaviour
 
             if (microphoneText != null)
                 microphoneText.text = "No microphone found.";
-
             return;
         }
-
         microphoneName = devices[0];
 
         Debug.Log("Microphone found: " + microphoneName);
@@ -71,15 +66,11 @@ public class MicroPhone : MonoBehaviour
 
             return;
         }
-
         microphoneStarted = true;
-
         Debug.Log("Microphone started successfully.");
-
         if (microphoneText != null)
             microphoneText.text = "Microphone started successfully.";
     }
-
     void OnDestroy()
     {
         if (microphoneStarted && !string.IsNullOrEmpty(microphoneName))
@@ -87,6 +78,5 @@ public class MicroPhone : MonoBehaviour
             if (Microphone.IsRecording(microphoneName))
                 Microphone.End(microphoneName);
         }
-    }
-    
+    }   
 }     
