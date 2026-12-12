@@ -1,10 +1,10 @@
 using System.Collections;
+using Unity.Android.Gradle;
 using UnityEngine;
 using UnityEngine.UI;
 
-
 public class GamePlay : MonoBehaviour
-{
+{  
     public Button englishButton;
 
     [Header("Card")]
@@ -27,9 +27,11 @@ public class GamePlay : MonoBehaviour
     public TMPro.TextMeshProUGUI year;
 
     private Color whiteColor = Color.white;
-    private Color yellowColor = new Color32(255, 123, 0, 255);
+    private Color yellowColor = new Color32(255, 123, 0, 255);  
 
-    //private string currentTaragetAnswer = "";
+                  
+
+    //private string currentTaragetAnsw er = "";
    //private bool isWaitingForCorrectAnswer = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -46,7 +48,7 @@ public class GamePlay : MonoBehaviour
     IEnumerator Dealy()
     {
         day.color = whiteColor;
-        // date.color = whiteColor;
+        // date.color = whiteColor;78
        // month.color = whiteColor;
       // year.color = whiteColor;
 
@@ -104,5 +106,5 @@ public class GamePlay : MonoBehaviour
    //            voiceButtonScript.StartListening();
   //        }
  //    }
-//}
+//   }
  

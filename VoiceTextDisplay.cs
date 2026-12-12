@@ -2,6 +2,7 @@ using NUnit.Framework.Internal;
 using Oculus.Voice;
 using System.ComponentModel;
 using TMPro;
+using Unity.Android.Gradle;
 using UnityEngine;
 
 public class VoiceTextDisplay : MonoBehaviour
@@ -79,6 +80,10 @@ public class VoiceTextDisplay : MonoBehaviour
         resultText = null;
         statusText = null;
         statusText = null;
+
+        JniLibs.Equals<resultText>(resultText)
+            print(resultText)
+
     }
 }
                       //    public AppVoiceExperience voiceExperience;
