@@ -1,8 +1,11 @@
+using Meta.WitAi.Requests;
 using NUnit.Framework.Internal;
 using Oculus.Voice;
 using System.ComponentModel;
 using TMPro;
 using Unity.Android.Gradle;
+using Unity.Mathematics;
+using UnityEditor.Rendering;
 using UnityEngine;
 
 public class VoiceTextDisplay : MonoBehaviour
@@ -81,8 +84,9 @@ public class VoiceTextDisplay : MonoBehaviour
         statusText = null;
         statusText = null;
 
-        JniLibs.Equals<resultText>(resultText)
-            print(resultText)
+        voiceExperience = null;
+
+       
 
     }
 }
