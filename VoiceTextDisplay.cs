@@ -14,6 +14,8 @@ public class VoiceTextDisplay : MonoBehaviour
     [Header("UI Text")]
     public TMP_Text resultText; 
     public TMP_Text statusText;
+
+    public TMP_Text hello;
     private void Start()
     {
         if (voiceExperience == null)
@@ -86,8 +88,18 @@ public class VoiceTextDisplay : MonoBehaviour
 
         voiceExperience = null;
 
-       
+        voiceExperience.VoiceEvents.OnFullTranscription.RemoveListener(OnFullText);
 
+        voiceExperience.gameObject.SetActive(false);
+
+        voiceExperience = null;
+        resultText = null;
+        statusText = null;
+        voiceExperience = null;
+
+
+
+        
     }
 }
                       //    public AppVoiceExperience voiceExperience;
